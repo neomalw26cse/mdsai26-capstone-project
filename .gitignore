@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# re-creatable from the raw archive / public sources
+data/external/
+data/interim/
+data/processed/
+outputs/outbox/
+
+# local secrets
+.env

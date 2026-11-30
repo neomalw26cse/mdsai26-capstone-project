@@ -1,0 +1,11 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+lightgbm
+torch
+PyYAML
+requests
+matplotlib
+joblib
+pytest
