@@ -8,4 +8,4 @@ PyYAML
 requests
 matplotlib
 joblib
-pytest
+pytestipykernel
